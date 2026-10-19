@@ -41,6 +41,7 @@ npm run debug:ios    # build + run a Debug build on a connected iOS device (need
 npm run debug:android # build + run a Debug build on a connected Android device (needs Metro running)
 npm run device:ios    # build + run a Release build on a connected iOS device (JS bundle embedded, no Metro needed)
 npm run device:android # build + run a Release build on a connected Android device (JS bundle embedded, no Metro needed)
+npm run reinstall:ios  # renew the signing profile + rebuild/reinstall the iOS Release build without prebuild — use when the free-account provisioning profile expires (every 7 days)
 ```
 
 ## Project structure
