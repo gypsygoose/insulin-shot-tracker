@@ -27,7 +27,15 @@
       "@react-native-community/datetimepicker",
       "expo-localization",
       "expo-sharing",
-      "expo-status-bar"
+      "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "usePrecompiledModules": false
+          }
+        }
+      ]
     ]
   }
 }
