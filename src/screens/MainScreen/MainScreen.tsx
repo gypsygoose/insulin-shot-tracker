@@ -230,7 +230,6 @@ export function MainScreen() {
         barStyle={
           resolvedScheme === ThemeMode.Light ? "dark-content" : "light-content"
         }
-        backgroundColor={colors.background}
       />
 
       <ToastStack toasts={toasts} onDismiss={dismissToast} />
